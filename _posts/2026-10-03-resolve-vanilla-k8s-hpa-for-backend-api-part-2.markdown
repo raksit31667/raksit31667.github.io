@@ -2,7 +2,7 @@
 layout: post
 title: "Migrate workload autoscaling solution สำหรับ backend API ใน Kubernetes"
 date: 2026-10-03
-tags: []
+tags: [gitops, argocd, kubernetes, datadog]
 ---
 
 หลังจากที่ได้เล่าถึงแนวคิดในแก้ปัญหาที่เกิดขึ้นใน workload autoscaling solution สำหรับ backend API ใน Kubernetes ไปแล้ว blog นี้ก็จะมาเจาะลึกว่าแล้วการ migrate จาก solution เดิมมาเป็นของใหม่นั้นมันเป็นยังไง ไปจนถึงเจอปัญหาที่ซ่อนเงียบอยู่มาตลอด ทำให้เกิดการเรียนรู้พฤติกรรมของ Kubernetes และ ArgoCD มากขึ้น ไปดูกัน  
